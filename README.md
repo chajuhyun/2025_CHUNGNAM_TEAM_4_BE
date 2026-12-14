@@ -8,7 +8,7 @@
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
 
-구름톤 유니브 4기 충남지부 해커톤 (5개 대학 연합) · 팀 고기사조 6인 · **11팀 중 3위 수상**
+제1회 충남권 대학 연합 해커톤 '충남톤 2025' · 팀 고기사조 6인 · **우수상 (11팀 중 3위)**
 
 </div>
 
